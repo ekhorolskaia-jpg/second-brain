@@ -1,15 +1,15 @@
 {
-  "name": "ai-first-os",
+  "name": "second-brain",
   "version": "2.4.1",
-  "description": "A product operating system for working with agents. Install with npx, no clone required.",
+  "description": "Second Brain for Claude Code in English, Spanish and Russian. Based on AI First OS by Pedro Romero Luna (MIT).",
   "license": "MIT",
-  "homepage": "https://github.com/pedroromeroluna/ai-first-os",
+  "homepage": "https://4kath.com/brain/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pedroromeroluna/ai-first-os.git"
+    "url": "git+https://github.com/ekhorolskaia-jpg/second-brain.git"
   },
   "bin": {
-    "ai-first-os": "bin/ai-first-os.js"
+    "second-brain": "bin/ai-first-os.js"
   },
   "files": [
     "core/",

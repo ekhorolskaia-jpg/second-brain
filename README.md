@@ -1,8 +1,26 @@
+# 🧠 Second Brain — by 4Kath
+
+**EN** · Your AI second brain for Claude Code: it knows you, your tasks and your standards, and works with Trello, Figma and GitHub. Works in **English, Spanish and Russian**.
+**ES** · Tu segundo cerebro de IA para Claude Code: te conoce a vos, tus tareas y tus estándares, y trabaja con Trello, Figma y GitHub. Funciona en **inglés, español y ruso**.
+**RU** · Твой второй мозг для Claude Code: знает тебя, твои задачи и стандарты, работает с Trello, Figma и GitHub. Работает на **английском, испанском и русском**.
+
+Guide · Guía · Инструкция: **https://4kath.com/brain/**
+
+```
+npx github:ekhorolskaia-jpg/second-brain
+```
+
+> Based on [AI First OS](https://github.com/pedroromeroluna/ai-first-os) by Pedro Romero Luna (MIT License).
+> This edition adds Russian (setup interview, templates, Obsidian labels and the manual `KAK-ETO-RABOTAET.md`)
+> and points the install at this repository. The original license is kept in `LICENSE`.
+
+---
+
 <p align="center">
   <img src="assets/ai-first-os-logo.svg" alt="AI First OS" width="480">
 </p>
 
-# AI First OS
+# AI First OS (Second Brain edition)
 
 Latest version and what changed in it: [Releases](https://github.com/pedroromeroluna/ai-first-os/releases) · [CHANGELOG.md](CHANGELOG.md).
 
@@ -42,7 +60,7 @@ search (`recall`; the AI searches files as plain text instead). Install Python f
 and they start working; nothing needs to be reinstalled.
 
 **Node is not a requirement of the git-clone path below, and that path never runs `npx`.** Node
-belongs to two optional things: installing with `npx ai-first-os` instead of cloning, and the pack of
+belongs to two optional things: installing with `npx github:ekhorolskaia-jpg/second-brain` instead of cloning, and the pack of
 skills offered at the end of either path, which travels through the skills.sh CLI —`npx`, which is
 part of Node—. Without Node, use the git-clone path; the system installs completely either way, and
 the pack stays as a task in your backlog with the exact command in it until you have Node.
@@ -53,10 +71,10 @@ the pack stays as a task in your backlog with the exact command in it until you 
 
 **With Node.js, `npx` is the short path.** Paste this to your agent, once:
 
-> Run `npx ai-first-os`, then read and follow the exact path it prints — that is the skill that
+> Run `npx github:ekhorolskaia-jpg/second-brain`, then read and follow the exact path it prints — that is the skill that
 > conducts the interview.
 
-`npx ai-first-os` checks the two requirements from the table above the same way the rest of this page describes, then leaves
+`npx github:ekhorolskaia-jpg/second-brain` checks the two requirements from the table above the same way the rest of this page describes, then leaves
 the system at `~/.ai-first-os` — replacing whatever was there before, never merging with it — and
 prints the path of the skill to read next. It never installs system software, never asks a question,
 and never runs anything from what it just copied. **Do not replicate what it does by hand**: a
@@ -66,7 +84,7 @@ deliverable, and running it again is always the fix.
 **Without Node.js, clone the repository instead.** Save this message and paste it to your agent,
 once:
 
-> Install AI First OS from `github.com/pedroromeroluna/ai-first-os`. Bring the repository down to a
+> Install AI First OS from `github.com/ekhorolskaia-jpg/second-brain`. Bring the repository down to a
 > fixed local folder on this machine —you will need it to update later—, run its bootstrap to build
 > my brain with a short interview about who I am and which workspaces I work in, if any, and then
 > run its installer to hook it into that brain. Ask me whatever the interview needs before writing

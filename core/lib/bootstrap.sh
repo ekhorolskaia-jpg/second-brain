@@ -5,7 +5,7 @@
 # Uso: bootstrap.sh --brain DIR --answers ARCHIVO
 #
 # Formato del archivo de respuestas — una clave por línea, `clave: valor` (spec 021):
-#   language: idioma de todo lo que se escribe: `en` o `es`. Primera clave; sin ella, `en`.
+#   language: idioma de todo lo que se escribe: `en`, `es` o `ru`. Primera clave; sin ella, `en`.
 #   name:     nombre del operador
 #   profile:  el rol en una línea ("Senior PM en una fintech")
 #   voice:    una línea por ítem de la voz (se repite; la entrevista la declara opcional)

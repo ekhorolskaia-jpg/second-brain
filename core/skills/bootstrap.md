@@ -54,10 +54,10 @@ thing being done.
 
 Everything below assumes the product is hooked into the brain (`.os/core` resolves). If it does
 not, install it first. **Check for `~/.ai-first-os/core/install.sh` before cloning anything** — if
-it is there, `npx ai-first-os` already brought the product down and there is nothing to fetch:
+it is there, `npx github:ekhorolskaia-jpg/second-brain` already brought the product down and there is nothing to fetch:
 
 1. If `~/.ai-first-os/core/install.sh` exists, use it directly. Otherwise, clone
-   `github.com/pedroromeroluna/ai-first-os` to a fixed local folder outside the brain (the operator
+   `github.com/ekhorolskaia-jpg/second-brain` to a fixed local folder outside the brain (the operator
    will need it to update later).
 2. Run `<product>/core/install.sh <brain-path>` — idempotent; it hooks the session contract, the
    resolvers, the subagents and the nine skills of the system by symlink. The packs are not in that
@@ -79,7 +79,7 @@ no symlinks and no `.os/core` — a install that looks done and is not. The scri
 running it is always cheaper and safer than replicating what it does.
 
 There is one way in through the browser and one through `npx`, and no third path: the clone above,
-or the folder `npx ai-first-os` already left at `~/.ai-first-os`. If `.os/core` already resolves,
+or the folder `npx github:ekhorolskaia-jpg/second-brain` already left at `~/.ai-first-os`. If `.os/core` already resolves,
 skip this step entirely.
 
 ## The interview
@@ -91,13 +91,14 @@ is answered in a line. Whatever the system can learn with use is not asked.
 created without a question — the day a company or a client appears, `new-workspace` adds a second
 one, deliberately.
 
-1. **Language.** The only question asked in two languages, because it is the one that decides the
+1. **Language.** The only question asked in three languages, because it is the one that decides the
    rest:
-   > What language do you want to work in — English or Spanish? / ¿En qué idioma querés trabajar
-   > — inglés o español?
+   > What language do you want to work in — English, Spanish or Russian? / ¿En qué idioma querés
+   > trabajar — inglés, español o ruso? / На каком языке будем работать — английский, испанский
+   > или русский?
 
    **Everything after this comes out in the language chosen**: the three questions that follow, the
-   files that get written, and the session from here on. Today the system writes `en` and `es`.
+   files that get written, and the session from here on. Today the system writes `en`, `es` and `ru`.
 2. **Your name.**
 3. **Your role**, in one line (example: "Senior PM at a fintech").
 4. **Your voice**: tone, and words you would never use. **Optional** — say so when asking: if the
@@ -120,7 +121,7 @@ Build an answers file and run the deterministic part:
 Format of the answers file, one key per line:
 
 ```
-language: en|es
+language: en|es|ru
 name: <name>
 profile: <the role, one line>
 voice: <one item>
@@ -213,7 +214,7 @@ Run the offer, which reads what is already in `.claude/skills/` and prints the e
 ```
 
 **Check Node first (`node --version`) — the branch is the state of the machine, not how the system
-got installed.** Whoever came in through `npx ai-first-os` has Node by construction; whoever pasted
+got installed.** Whoever came in through `npx github:ekhorolskaia-jpg/second-brain` has Node by construction; whoever pasted
 the git-clone prompt may or may not.
 
 - **Node present: one question, not two.** There is nothing to defer when the download can run right

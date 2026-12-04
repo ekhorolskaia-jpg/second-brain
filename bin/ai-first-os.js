@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 
-// AI First OS launcher — this is what `npx ai-first-os` runs.
+// AI First OS launcher — this is what `npx github:ekhorolskaia-jpg/second-brain` runs.
 //
 // It does three things, in this order, and nothing else:
 //   1. checks git is on PATH — the one hard requirement of the system, the same check
@@ -73,11 +73,11 @@ if (require.main !== module) {
 if (!hasCommand('git')) {
   fail(
     'git is missing. Install it from the official channel (macOS: `xcode-select --install`; ' +
-      "Windows: git-scm.com) and run `npx ai-first-os` again — nothing was written."
+      "Windows: git-scm.com) and run `npx github:ekhorolskaia-jpg/second-brain` again — nothing was written."
   );
 }
 
-// Printed in both languages, English first: the brain does not exist yet, so its language is unknown.
+// Printed in all three languages, English first: the brain does not exist yet, so its language is unknown.
 const PYTHON_WARNING =
   "Python 3 was not found \u2014 installing anyway. Without Python, 2 features won't be available:\n" +
   '  \u2022 Connecting a code repository (mount-repo).\n' +
@@ -91,7 +91,14 @@ const PYTHON_WARNING =
   '  \u2022 La b\u00fasqueda de Living Memory (recall). La IA busca en los archivos como texto com\u00fan: no puede\n' +
   '    poner la versi\u00f3n vigente de un documento por encima de una reemplazada, abrir la secci\u00f3n exacta\n' +
   '    ni seguir de qu\u00e9 trata un documento o qu\u00e9 lo reemplaz\u00f3.\n' +
-  'Para tenerlas: instal\u00e1 Python (python.org). No hace falta reinstalar nada.\n';
+  'Para tenerlas: instal\u00e1 Python (python.org). No hace falta reinstalar nada.\n' +
+  '\n' +
+  'Python 3 не найден, установка продолжается. Без Python не будут работать 2 функции:\n' +
+  '  \u2022 Подключение репозитория с кодом (mount-repo).\n' +
+  '  \u2022 Поиск по Living Memory (recall). ИИ будет искать по файлам как по обычному тексту: не сможет\n' +
+  '    ставить актуальную версию документа выше заменённой, открывать нужный раздел\n' +
+  '    и понимать, о чём документ и что его заменило.\n' +
+  'Чтобы их включить, установи Python (python.org). Переустанавливать ничего не нужно.\n';
 
 // The marker means "the launcher already warned during this install": it is deleted at the start of
 // every run and written only when this run warns. A retry of the launcher warns again.
@@ -128,7 +135,7 @@ const LOGO = [
   '╚═╝  ╚═╝╚═╝  ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝   ╚═╝      ╚═════╝ ╚══════╝',
 ];
 const LOGO_WIDTH = 68;
-const TAGLINE = 'An OS to work with your second brain and manage your context.';
+const TAGLINE = 'Second Brain by 4Kath \u00b7 based on AI First OS \u00b7 EN / ES / RU';
 const ROW_TOP = [0x8f, 0xd0, 0xff]; // light blue, first row
 const ROW_BOTTOM = [0x00, 0x78, 0xff]; // brand blue, last row
 const TAGLINE_TO = [0x4f, 0xc3, 0xff]; // tagline gradient: brand blue to this
@@ -238,7 +245,7 @@ printLogo().then(() => {
   process.stdout.write('AI First OS is installed at ' + dest + '\n');
   process.stdout.write(
     'Do not replicate this script by hand: a hand-copied install skips the symlinks the system ' +
-      'needs and leaves it broken. This script is the deliverable — run `npx ai-first-os` again ' +
+      'needs and leaves it broken. This script is the deliverable — run `npx github:ekhorolskaia-jpg/second-brain` again ' +
       'instead of rewriting it.\n'
   );
   process.stdout.write('Tell your agent: read and follow ' + bootstrapPath + '\n');

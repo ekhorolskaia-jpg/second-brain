@@ -202,7 +202,7 @@ os_render() {
 
 # ---------------------------------------------------------------- el idioma de lo que se escribe
 # Los idiomas que el producto sabe escribir. Única enunciación de la lista.
-OS_LANGUAGES="en es"
+OS_LANGUAGES="en es ru"
 
 # La carpeta de esta librería: de acá cuelgan los templates y el catálogo de strings.
 OS_LIB_DIR=$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" && pwd)
@@ -347,6 +347,7 @@ OS_MANUAL_LINK="HOW-IT-WORKS.md"
 os_manual_file() {
   case "$1" in
     es) printf 'COMO-FUNCIONA.md' ;;
+    ru) printf 'KAK-ETO-RABOTAET.md' ;;
     *) printf 'HOW-IT-WORKS.md' ;;
   esac
 }

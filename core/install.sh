@@ -86,7 +86,7 @@ if [ -f "$lang_file" ]; then
   while IFS= read -r line || [ -n "$line" ]; do
     case "$line" in
       'language: '*)
-        case "${line#language: }" in en) lang="en" ;; es) lang="es" ;; esac
+        case "${line#language: }" in en) lang="en" ;; es) lang="es" ;; ru) lang="ru" ;; esac
         break
         ;;
     esac
