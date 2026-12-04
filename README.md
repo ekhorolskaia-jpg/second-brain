@@ -11,7 +11,7 @@ npx github:ekhorolskaia-jpg/second-brain
 ```
 
 > Based on [AI First OS](https://github.com/pedroromeroluna/ai-first-os) by Pedro Romero Luna (MIT License).
-> This edition adds Russian (setup interview, templates, Obsidian labels and the manual `KAK-ETO-RABOTAET.md`)
+> This edition adds Russian (setup interview, templates and the manual `KAK-ETO-RABOTAET.md`)
 > and points the install at this repository. The original license is kept in `LICENSE`.
 
 ---
@@ -122,12 +122,9 @@ parts, and each one runs only when it applies:
 2. **The pack**, if you installed it. The agent runs
    `npx --yes skills add pedroromeroluna/ai-first-product-skills --agent claude-code --yes` again, which replaces the skills in
    `.claude/skills/` with the published version. With no pack installed there is nothing to refresh, and this half is skipped.
-3. **The Obsidian look.** The agent runs `.os/core/lib/obsidian-look.sh --brain .` from your brain. A brain that
-   already has the look gets the new version of its style files, without being asked. A brain that never
-   answered is asked once. A brain that said no is left alone.
 
 Your brain —your workspaces, your decisions, your content— is not touched: the update only
-refreshes the tools and, if you took it, the style files of the Obsidian look. And if the installer were run by mistake through the hook that is already
+refreshes the tools. And if the installer were run by mistake through the hook that is already
 installed, it stops on its own with a message before writing anything.
 
 ## Layout

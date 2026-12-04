@@ -19,7 +19,7 @@ The commands that create a level add their glob or their content line. A file th
 two reaches is a finding of the check, not a case to ignore.
 
 The first `content:` line is the system's user manual, in the language of this brain: it is part of
-the product, it lives at the root so it can be read from Obsidian, and it is never work.
+the product, it lives at the root so it can be read from any editor, and it is never work.
 
 This file lives in `.system/` with the root resolver and the mounts table: the machinery of the root.
 The account (`account/`) is what the person edits.

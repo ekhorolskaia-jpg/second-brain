@@ -66,7 +66,7 @@
 # THE CALLOUT (spec 077). Next to the key, the mark writes one line at the top of the body, right
 # after the frontmatter, followed by a blank line: `> [!WARNING] This file was replaced by <path>`
 # (`SUPERSEDE_CALLOUT` of the strings catalog, in the language of the brain). A reader who opens the
-# file in Obsidian or GitHub sees it without reading the frontmatter. Running the mark again changes
+# file in an editor or on GitHub sees it without reading the frontmatter. Running the mark again changes
 # nothing; marking with another `--by` rewrites that one line; `--unmark` removes the key and the
 # callout and leaves the rest of the file byte for byte as it was before the mark. The callout is
 # recognised by an ownership marker at the end of its line (`<!-- os:superseded -->`, hidden when

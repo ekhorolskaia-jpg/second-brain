@@ -618,26 +618,6 @@ en: Later — everything else works without it, and nothing is noted down
 es: Después — todo lo demás funciona sin él, y no se anota nada
 ru: Позже — всё остальное работает без него, ничего не записывается
 
-key: OBSIDIAN_LOOK_QUESTION
-en: Do you read your brain in Obsidian? I can leave it with the AI First OS look: icons, covers, colors and margins. It changes how it looks in Obsidian and nothing you wrote.
-es: ¿Leés tu cerebro en Obsidian? Puedo dejarlo con la apariencia de AI First OS: íconos, portadas, colores y márgenes. Cambia cómo se ve en Obsidian y nada de lo que escribiste.
-ru: Ты читаешь свой мозг в Obsidian? Могу оформить его в стиле AI First OS: иконки, обложки, цвета и отступы. Меняется только вид в Obsidian, твои записи остаются как есть.
-
-key: OBSIDIAN_LOOK_OPTION_APPLY
-en: Apply it
-es: Aplicarla
-ru: Оформить
-
-key: OBSIDIAN_LOOK_OPTION_NO
-en: No, thanks
-es: No, gracias
-ru: Нет, спасибо
-
-key: OBSIDIAN_LOOK_ALREADY_APPLIED
-en: The look is already applied: nothing changed. It is turned off from Obsidian's settings.
-es: La apariencia ya está aplicada: no cambió nada. Se apaga desde los ajustes de Obsidian.
-ru: Оформление уже применено: ничего не изменилось. Отключить его можно в настройках Obsidian.
-
 key: CHOICE_REPLY_WITH_NUMBER
 en: Reply with the number.
 es: Contestá con el número.

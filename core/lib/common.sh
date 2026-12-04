@@ -1029,7 +1029,7 @@ VALUES
 # ---------------------------------------------------------------- relative links (spec 076, C18)
 # os_rel_link FROM_DIR TO -> TO written relative to FROM_DIR. Both are relative to the brain; FROM_DIR
 # has no trailing slash and is empty for the brain itself. This is what makes a generated index open
-# its lines with one click from Obsidian and from GitHub.
+# its lines with one click from an editor and from GitHub.
 os_rel_link() {
   local from="$1" to="$2" up=""
   while [ -n "$from" ]; do

@@ -225,7 +225,7 @@ cost the same: what spends the agent's context is opening the file, not how the 
 ## ⚙️ Where the machinery lives
 
 The tools —skills, scripts, agents— live in `.os/`, `.claude/` and `.agents/`. Those folders are
-hidden in Obsidian and visible from the terminal, and what the system puts in them is a **link** to
+hidden (their names start with a dot), and what the system puts in them is a **link** to
 the installed product: updating the system never touches your data, and your data never travels
 inside the product.
 
@@ -237,14 +237,9 @@ link to each one, which is where Claude Code reads skills from; the system looks
 first and counts a skill that is in both folders once. Any skill you write yourself goes next to
 them, as a plain folder in `.claude/skills/`.
 
-**The Obsidian look.** If you read your brain in Obsidian, the agent offers you once, when it finishes
-installing or at your next update, to give it the AI First OS look: icons, covers, colors and wider
-margins. It changes how things look in Obsidian and nothing you wrote. If you said no, ask for it
-later: "give my brain the AI First OS look". Once you have it, each update keeps it current.
-
 > [!TIP] To update, ask any session to "update the system"
 > To update, ask any session: **"update the system"**. That sentence is all you need, and it
-> covers everything that is installed — the system, the packs and the Obsidian look. What it does step by step is
+> covers everything that is installed — the system and the packs. What it does step by step is
 > written once, in the `README.md` of the product's folder under **Update**; this manual points at
 > it instead of telling it again, because two versions of the same procedure drift apart.
 

@@ -85,7 +85,7 @@ head=$(os_head_file "$brain") || true
 os_render_lang "$templates/README.md" "$language" \
   "NAME=$name" "ROLE=$role" "TITLE=$title" "OWNER=$owner" "DATE=$today" "IDENTITY=$identity" \
   > "$dir/$head"
-# Hidden (D9): only the system reads it, and Obsidian does not show a file that starts with a dot.
+# Hidden (D9): only the system reads it, and editors hide a file that starts with a dot.
 os_render_lang "$templates/resolver.md" "$language" "NAME=$name" > "$dir/.resolver.md"
 
 os_check_identity_cap "$dir/$head"

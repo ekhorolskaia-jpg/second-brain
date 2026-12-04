@@ -235,7 +235,7 @@ lo mismo: lo que gasta la ventana del agente es abrir el archivo, no cómo está
 ## ⚙️ Dónde vive la maquinaria
 
 Las herramientas —skills, scripts, agentes— viven en `.os/`, `.claude/` y `.agents/`. Esas carpetas
-están ocultas en Obsidian y se ven desde la terminal, y lo que el sistema pone adentro es un
+están ocultas (su nombre empieza con un punto), y lo que el sistema pone adentro es un
 **enlace** al producto instalado: actualizar el sistema no toca tus datos, y tus datos nunca viajan
 adentro del producto.
 
@@ -247,15 +247,9 @@ Los skills de un pack están en `.agents/skills/<nombre>/SKILL.md`, una carpeta 
 busca primero en `.agents/skills/` y cuenta una sola vez un skill que está en las dos carpetas.
 Cualquier skill que escribas vos va al lado, como carpeta común en `.claude/skills/`.
 
-**La apariencia de Obsidian.** Si leés tu cerebro en Obsidian, el agente te ofrece una sola vez, al terminar
-de instalar o en tu próxima actualización, dejarlo con la apariencia de AI First OS: íconos, portadas,
-colores y márgenes más anchos. Cambia cómo se ve en Obsidian y nada de lo que escribiste. Si dijiste que no,
-pedila más adelante: "dejá mi cerebro con la apariencia de AI First OS". Con ella puesta, cada actualización
-la mantiene al día.
-
 > [!TIP] Para actualizar, pedile a cualquier sesión «actualizá el sistema»
 > Para actualizar, pedile a cualquier sesión: **"actualizá el sistema"**. Con esa frase alcanza, y
-> cubre todo lo que está instalado — el sistema, los packs y la apariencia de Obsidian. Qué hace paso a paso
+> cubre todo lo que está instalado — el sistema y los packs. Qué hace paso a paso
 > está escrito una sola vez, en el `README.md` de la carpeta del producto bajo **Update**; este
 > manual apunta ahí en vez de contarlo de nuevo, porque dos versiones del mismo procedimiento se
 > separan.
